@@ -19,8 +19,10 @@ import warnings
 warnings.filterwarnings("ignore")
 import pygame
 
+import cc_crash
 import cc_promo
 import cc_update
+from cc_version import NAME as CC_NAME, VERSION as CC_VERSION
 import gfx
 from audio import Audio
 from bot import Bot
@@ -731,4 +733,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    cc_crash.run(main, CC_NAME, CC_VERSION)
