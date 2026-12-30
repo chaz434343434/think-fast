@@ -1,4 +1,6 @@
 @echo off
 cd /d "%~dp0"
-py -3.9 thinkfast.py
+set PY=py -3.9
+if exist "%~dp0.venv\Scripts\python.exe" set PY="%~dp0.venv\Scripts\python.exe"
+%PY% thinkfast.py
 if errorlevel 1 pause
